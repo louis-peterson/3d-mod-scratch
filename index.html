@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src * 'self' 'unsafe-inline' 'unsafe-eval' data: blob:"
+    >
+    <meta name="theme-color" content="#000000">
+    <title>3D Mod Scratch</title>
+    <link rel="stylesheet" href="app.css">
+  </head>
+  <body>
+    <main id="app"></main>
+
+    <section id="loading" class="screen" aria-live="polite">
+      <noscript>Enable JavaScript to run this project.</noscript>
+      <div class="progress-bar-outer">
+        <div id="loading-inner" class="progress-bar-inner"></div>
+      </div>
+    </section>
+
+    <section id="error" class="screen" hidden>
+      <h1>Unable to start the project</h1>
+      <details>
+        <summary id="error-message"></summary>
+        <pre id="error-stack"></pre>
+      </details>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
