@@ -1,0 +1,6676 @@
+{
+  "source": "assets/project.json",
+  "note": "Original hashed filenames are retained for runtime compatibility.",
+  "assets": [
+    {
+      "assetId": "0014b7614d25fc3923a4c3d242e0f8f1",
+      "dataFormat": "svg",
+      "file": "assets/0014b7614d25fc3923a4c3d242e0f8f1.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "|",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "|",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "|",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "021d2483115e04221798936ab5b07a63",
+      "dataFormat": "svg",
+      "file": "assets/021d2483115e04221798936ab5b07a63.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "h",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "h",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "h",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "045a8675779708f10f30b9db2a226c1c",
+      "dataFormat": "svg",
+      "file": "assets/045a8675779708f10f30b9db2a226c1c.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "costumes-2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "07377ed027daa5bb78d1497b5ba0c458",
+      "dataFormat": "svg",
+      "file": "assets/07377ed027daa5bb78d1497b5ba0c458.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "+",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "+",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "+",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "0754745595ab63a8f1dc10cbba43d236",
+      "dataFormat": "svg",
+      "file": "assets/0754745595ab63a8f1dc10cbba43d236.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "07bb30bffd5f8ea03785bce028af847b",
+      "dataFormat": "svg",
+      "file": "assets/07bb30bffd5f8ea03785bce028af847b.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "o",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "o",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "o",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "08f6feb4644be114773293b52fcff190",
+      "dataFormat": "svg",
+      "file": "assets/08f6feb4644be114773293b52fcff190.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "code-4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "08fe5bd353a3db34648dcc50ea0c9dcd",
+      "dataFormat": "svg",
+      "file": "assets/08fe5bd353a3db34648dcc50ea0c9dcd.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "D",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "D",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "D",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "0bdfca988db27d4befb4923f9c92623a",
+      "dataFormat": "svg",
+      "file": "assets/0bdfca988db27d4befb4923f9c92623a.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "run-3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "0dba3cf27a6efd840698489ed2fd2f63",
+      "dataFormat": "svg",
+      "file": "assets/0dba3cf27a6efd840698489ed2fd2f63.svg",
+      "references": [
+        {
+          "target": "Alert",
+          "kind": "costume",
+          "name": "run",
+          "bitmapResolution": 1,
+          "rotationCenterX": 46.14024390243901,
+          "rotationCenterY": 47.24391243902437
+        }
+      ]
+    },
+    {
+      "assetId": "0e031de53b6eeadb12a1585c45771a33",
+      "dataFormat": "svg",
+      "file": "assets/0e031de53b6eeadb12a1585c45771a33.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-search",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "0e8033ca3623fcefafe23b6b9a411801",
+      "dataFormat": "svg",
+      "file": "assets/0e8033ca3623fcefafe23b6b9a411801.svg",
+      "references": [
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "large",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "a",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "b",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "c",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "d",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "e",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "f",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "g",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "h",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "i",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "j",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "k",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "l",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "m",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "n",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "o",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "p",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "q",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "r",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "s",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "t",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "u",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "v",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "w",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "x",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "y",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        },
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "z",
+          "bitmapResolution": 1,
+          "rotationCenterX": 329.77477477477487,
+          "rotationCenterY": 237.26492886328936
+        }
+      ]
+    },
+    {
+      "assetId": "0fb9be3e8397c983338cb71dc84d0b25",
+      "dataFormat": "svg",
+      "file": "assets/0fb9be3e8397c983338cb71dc84d0b25.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 46,
+          "rotationCenterY": 53
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 46,
+          "rotationCenterY": 53
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 46,
+          "rotationCenterY": 53
+        }
+      ]
+    },
+    {
+      "assetId": "1301ee4f21cb6d281a13d7de0455e2de",
+      "dataFormat": "svg",
+      "file": "assets/1301ee4f21cb6d281a13d7de0455e2de.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "t",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "t",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "t",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "14a8101f628824ac7c08fb484c072144",
+      "dataFormat": "svg",
+      "file": "assets/14a8101f628824ac7c08fb484c072144.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d14",
+          "bitmapResolution": 1,
+          "rotationCenterX": 49.2,
+          "rotationCenterY": 28.85
+        }
+      ]
+    },
+    {
+      "assetId": "1516ba5d64c195ea62a69c646a13278d",
+      "dataFormat": "svg",
+      "file": "assets/1516ba5d64c195ea62a69c646a13278d.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 50,
+          "rotationCenterY": 49.27
+        }
+      ]
+    },
+    {
+      "assetId": "15ad6c3a3f8e136f49c1f9d28723b0f5",
+      "dataFormat": "svg",
+      "file": "assets/15ad6c3a3f8e136f49c1f9d28723b0f5.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "^",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "^",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "^",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "166ddff2556127a0513869c37e41536d",
+      "dataFormat": "svg",
+      "file": "assets/166ddff2556127a0513869c37e41536d.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "C",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "C",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "C",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "17158eb16c8c6f4c134b45ca61ec60db",
+      "dataFormat": "svg",
+      "file": "assets/17158eb16c8c6f4c134b45ca61ec60db.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "I",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "I",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "I",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "17c98eda6a31879e2e018ae9151cf33e",
+      "dataFormat": "svg",
+      "file": "assets/17c98eda6a31879e2e018ae9151cf33e.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ts-circle",
+          "bitmapResolution": 1,
+          "rotationCenterX": 13,
+          "rotationCenterY": 13
+        }
+      ]
+    },
+    {
+      "assetId": "19fca0a504d39e31431499ebf9239472",
+      "dataFormat": "svg",
+      "file": "assets/19fca0a504d39e31431499ebf9239472.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "A",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "A",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "A",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "1b4d85426259d50726d2d64715c4da06",
+      "dataFormat": "svg",
+      "file": "assets/1b4d85426259d50726d2d64715c4da06.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "G",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "G",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "G",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "1b9ea4a41c998e6d9c84bac180e92319",
+      "dataFormat": "svg",
+      "file": "assets/1b9ea4a41c998e6d9c84bac180e92319.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ts-select",
+          "bitmapResolution": 1,
+          "rotationCenterX": 13,
+          "rotationCenterY": 13
+        }
+      ]
+    },
+    {
+      "assetId": "1bc5d53c078c45fc1f46f124513f5eff",
+      "dataFormat": "svg",
+      "file": "assets/1bc5d53c078c45fc1f46f124513f5eff.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "run-5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "1f182001ea369fc5257aab813a8ed3ad",
+      "dataFormat": "svg",
+      "file": "assets/1f182001ea369fc5257aab813a8ed3ad.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "s",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "s",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "s",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "1f5bb9765a706cb7ca61294012da6068",
+      "dataFormat": "svg",
+      "file": "assets/1f5bb9765a706cb7ca61294012da6068.svg",
+      "references": [
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "#d3-colors",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "203517d93664ce79aa765c466794fbb6",
+      "dataFormat": "svg",
+      "file": "assets/203517d93664ce79aa765c466794fbb6.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "w",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "w",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "w",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "21bda2f5210a56a3dfa7ecbdeac2edb9",
+      "dataFormat": "svg",
+      "file": "assets/21bda2f5210a56a3dfa7ecbdeac2edb9.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#sp-frame",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "21ceb256925fb397100df14d9ea80fd1",
+      "dataFormat": "svg",
+      "file": "assets/21ceb256925fb397100df14d9ea80fd1.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "Z",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "Z",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "Z",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "254c1f9db4ee20f0bf5e2b2130889201",
+      "dataFormat": "svg",
+      "file": "assets/254c1f9db4ee20f0bf5e2b2130889201.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d6",
+          "bitmapResolution": 1,
+          "rotationCenterX": 54,
+          "rotationCenterY": 28.06
+        }
+      ]
+    },
+    {
+      "assetId": "272e45a8fe3222cd383e9b4af4134f14",
+      "dataFormat": "svg",
+      "file": "assets/272e45a8fe3222cd383e9b4af4134f14.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-size",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "27feb15124a5f6d765e9fae3aac48755",
+      "dataFormat": "svg",
+      "file": "assets/27feb15124a5f6d765e9fae3aac48755.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d19",
+          "bitmapResolution": 1,
+          "rotationCenterX": 30,
+          "rotationCenterY": 50.86
+        }
+      ]
+    },
+    {
+      "assetId": "282ed46b591ddbae4f90679fbd92e6c1",
+      "dataFormat": "svg",
+      "file": "assets/282ed46b591ddbae4f90679fbd92e6c1.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "#dot",
+          "bitmapResolution": 1,
+          "rotationCenterX": 1,
+          "rotationCenterY": 1
+        }
+      ]
+    },
+    {
+      "assetId": "2cb533fcf37cf84b0df02cab6b99fb40",
+      "dataFormat": "svg",
+      "file": "assets/2cb533fcf37cf84b0df02cab6b99fb40.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "M",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "M",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "M",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "2cf9e81e386a97a0755ee6f87db5729d",
+      "dataFormat": "svg",
+      "file": "assets/2cf9e81e386a97a0755ee6f87db5729d.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#listfoot",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "2db464d210aaa2814359dff90b3411a8",
+      "dataFormat": "svg",
+      "file": "assets/2db464d210aaa2814359dff90b3411a8.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "$",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "$",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "$",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "2ed70aa87ef547b46931e663bfa64b08",
+      "dataFormat": "svg",
+      "file": "assets/2ed70aa87ef547b46931e663bfa64b08.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d13",
+          "bitmapResolution": 1,
+          "rotationCenterX": 42,
+          "rotationCenterY": 30.84
+        }
+      ]
+    },
+    {
+      "assetId": "307b11b715326df74a60ff67cef89324",
+      "dataFormat": "png",
+      "file": "assets/307b11b715326df74a60ff67cef89324.png",
+      "references": [
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "penDot",
+          "bitmapResolution": 2,
+          "rotationCenterX": 2,
+          "rotationCenterY": 0
+        }
+      ]
+    },
+    {
+      "assetId": "31344fa2eca2d3f03ab10f99f3a05e7f",
+      "dataFormat": "svg",
+      "file": "assets/31344fa2eca2d3f03ab10f99f3a05e7f.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ts-line",
+          "bitmapResolution": 1,
+          "rotationCenterX": 13,
+          "rotationCenterY": 13
+        }
+      ]
+    },
+    {
+      "assetId": "319d338e83a4df8c28d186257be1bba5",
+      "dataFormat": "svg",
+      "file": "assets/319d338e83a4df8c28d186257be1bba5.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "a",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "a",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "a",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "337b338b2b10176221e638ac537854e6",
+      "dataFormat": "svg",
+      "file": "assets/337b338b2b10176221e638ac537854e6.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§7",
+          "bitmapResolution": 1,
+          "rotationCenterX": 73,
+          "rotationCenterY": 96
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§7",
+          "bitmapResolution": 1,
+          "rotationCenterX": 73,
+          "rotationCenterY": 96
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§7",
+          "bitmapResolution": 1,
+          "rotationCenterX": 73,
+          "rotationCenterY": 96
+        }
+      ]
+    },
+    {
+      "assetId": "34e6f52f87a8e35267c074253df609c2",
+      "dataFormat": "svg",
+      "file": "assets/34e6f52f87a8e35267c074253df609c2.svg",
+      "references": [
+        {
+          "target": "Stage",
+          "kind": "costume",
+          "name": "costumes",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Stage",
+          "kind": "costume",
+          "name": "sprites",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Stage",
+          "kind": "costume",
+          "name": "run",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "351ec9dbe1438639c219efd319cb29ad",
+      "dataFormat": "svg",
+      "file": "assets/351ec9dbe1438639c219efd319cb29ad.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 54,
+          "rotationCenterY": 64.54
+        }
+      ]
+    },
+    {
+      "assetId": "368fbe019bed254fe5d0a5cb992d2cfc",
+      "dataFormat": "svg",
+      "file": "assets/368fbe019bed254fe5d0a5cb992d2cfc.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "code-1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "3aa263ea6c036c01fe91c2bb5c1dc4f9",
+      "dataFormat": "svg",
+      "file": "assets/3aa263ea6c036c01fe91c2bb5c1dc4f9.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": " ",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": " ",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": " ",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "3ab46809998e21a8897bb350225adaf6",
+      "dataFormat": "svg",
+      "file": "assets/3ab46809998e21a8897bb350225adaf6.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": ";",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": ";",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": ";",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "3ae01dfa6f38e23e380be0fdf4f042c2",
+      "dataFormat": "svg",
+      "file": "assets/3ae01dfa6f38e23e380be0fdf4f042c2.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "O",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "O",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "O",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "3afad833094d8dff1c4ff79edcaa13d0",
+      "dataFormat": "svg",
+      "file": "assets/3afad833094d8dff1c4ff79edcaa13d0.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§9",
+          "bitmapResolution": 1,
+          "rotationCenterX": 70,
+          "rotationCenterY": 107
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§9",
+          "bitmapResolution": 1,
+          "rotationCenterX": 70,
+          "rotationCenterY": 107
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§9",
+          "bitmapResolution": 1,
+          "rotationCenterX": 70,
+          "rotationCenterY": 107
+        }
+      ]
+    },
+    {
+      "assetId": "3bd9f16b815b2daaf7d0bdfea125b509",
+      "dataFormat": "svg",
+      "file": "assets/3bd9f16b815b2daaf7d0bdfea125b509.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": ".",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": ".",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": ".",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "3d8e6aa89b56cf4df68ec3a7136166b5",
+      "dataFormat": "svg",
+      "file": "assets/3d8e6aa89b56cf4df68ec3a7136166b5.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "0",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "0",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "0",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "3d9aac729f101797e5671b57a5f26634",
+      "dataFormat": "svg",
+      "file": "assets/3d9aac729f101797e5671b57a5f26634.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "K",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "K",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "K",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "3dba251a218bef54810c7cf9e5e5d9ad",
+      "dataFormat": "svg",
+      "file": "assets/3dba251a218bef54810c7cf9e5e5d9ad.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "L",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "L",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "L",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "3f278a46b92e9062b47d5725720faa6f",
+      "dataFormat": "svg",
+      "file": "assets/3f278a46b92e9062b47d5725720faa6f.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "sprites-0",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "3fc22f1d483ff0f4f208ae6c0be01ebc",
+      "dataFormat": "svg",
+      "file": "assets/3fc22f1d483ff0f4f208ae6c0be01ebc.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "#",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "42341daec385769f49dad60f6f34afff",
+      "dataFormat": "svg",
+      "file": "assets/42341daec385769f49dad60f6f34afff.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ts-brush",
+          "bitmapResolution": 1,
+          "rotationCenterX": 13,
+          "rotationCenterY": 13
+        }
+      ]
+    },
+    {
+      "assetId": "44d890cfa9f31a79e7b03d04cd459ea2",
+      "dataFormat": "svg",
+      "file": "assets/44d890cfa9f31a79e7b03d04cd459ea2.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "P",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "P",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "P",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "463135ad29a71a2c6d210c8adb080401",
+      "dataFormat": "svg",
+      "file": "assets/463135ad29a71a2c6d210c8adb080401.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": ">",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": ">",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": ">",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "46e01aab9d47d9cacb87bbaf2307e18a",
+      "dataFormat": "svg",
+      "file": "assets/46e01aab9d47d9cacb87bbaf2307e18a.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#sp-mask",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "4a6f807af47725e67919a8d5f769aa80",
+      "dataFormat": "svg",
+      "file": "assets/4a6f807af47725e67919a8d5f769aa80.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ts-rect",
+          "bitmapResolution": 1,
+          "rotationCenterX": 13,
+          "rotationCenterY": 13
+        }
+      ]
+    },
+    {
+      "assetId": "4ae9673c6e15facb3eada5f754834b35",
+      "dataFormat": "svg",
+      "file": "assets/4ae9673c6e15facb3eada5f754834b35.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ts-shapes",
+          "bitmapResolution": 1,
+          "rotationCenterX": 13,
+          "rotationCenterY": 13
+        }
+      ]
+    },
+    {
+      "assetId": "4b0501b366424bd0307d7a446af05755",
+      "dataFormat": "svg",
+      "file": "assets/4b0501b366424bd0307d7a446af05755.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ts-reshape",
+          "bitmapResolution": 1,
+          "rotationCenterX": 13,
+          "rotationCenterY": 13
+        }
+      ]
+    },
+    {
+      "assetId": "4cdba5f6d4a89955bd0a1420edbfd4fc",
+      "dataFormat": "svg",
+      "file": "assets/4cdba5f6d4a89955bd0a1420edbfd4fc.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "k",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "k",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "k",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "4cdd8632848e327205ec8739fe8c7160",
+      "dataFormat": "svg",
+      "file": "assets/4cdd8632848e327205ec8739fe8c7160.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#sp-chrome",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "4dc5d9177a6d692c905addcc39247cd7",
+      "dataFormat": "svg",
+      "file": "assets/4dc5d9177a6d692c905addcc39247cd7.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "c",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "c",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "c",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "4def44e2237ae482ff51be39f6fcf8c2",
+      "dataFormat": "svg",
+      "file": "assets/4def44e2237ae482ff51be39f6fcf8c2.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-plus",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "4ef2c26204b8aa59a0415c3f7e68a6c3",
+      "dataFormat": "svg",
+      "file": "assets/4ef2c26204b8aa59a0415c3f7e68a6c3.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#lib-head",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "517b4d299e35cf3105d315a520727c01",
+      "dataFormat": "svg",
+      "file": "assets/517b4d299e35cf3105d315a520727c01.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d20",
+          "bitmapResolution": 1,
+          "rotationCenterX": 34,
+          "rotationCenterY": 49.07
+        }
+      ]
+    },
+    {
+      "assetId": "51b8e494983eac8b8bdf5a8bb9879c6f",
+      "dataFormat": "svg",
+      "file": "assets/51b8e494983eac8b8bdf5a8bb9879c6f.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": ")",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": ")",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": ")",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "5400e412297acc75fe0a5b08b183578c",
+      "dataFormat": "svg",
+      "file": "assets/5400e412297acc75fe0a5b08b183578c.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "q",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "q",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "q",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "54328448db552119e0a40f551091d4e7",
+      "dataFormat": "svg",
+      "file": "assets/54328448db552119e0a40f551091d4e7.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "V",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "V",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "V",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "5681799ae67d7f2eecc9170058c8c32e",
+      "dataFormat": "svg",
+      "file": "assets/5681799ae67d7f2eecc9170058c8c32e.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "sprites-3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "569ae647105ffbea93f5a82bc86fd5fb",
+      "dataFormat": "svg",
+      "file": "assets/569ae647105ffbea93f5a82bc86fd5fb.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "T",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "T",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "T",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "57550c7d562fe3fc2651ade424a56db6",
+      "dataFormat": "svg",
+      "file": "assets/57550c7d562fe3fc2651ade424a56db6.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d23",
+          "bitmapResolution": 1,
+          "rotationCenterX": 54,
+          "rotationCenterY": 33.96
+        }
+      ]
+    },
+    {
+      "assetId": "58b360ae2f423201ffb1bafe0a4525f1",
+      "dataFormat": "svg",
+      "file": "assets/58b360ae2f423201ffb1bafe0a4525f1.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "code-0",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "5a3d3a247922489a280423d4727beb85",
+      "dataFormat": "svg",
+      "file": "assets/5a3d3a247922489a280423d4727beb85.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-cube3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "5ade765ff71b0fb187296167538e8c74",
+      "dataFormat": "svg",
+      "file": "assets/5ade765ff71b0fb187296167538e8c74.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d15",
+          "bitmapResolution": 1,
+          "rotationCenterX": 62.16,
+          "rotationCenterY": 37.45
+        }
+      ]
+    },
+    {
+      "assetId": "5c0896569305ab177d87caa31aad2a72",
+      "dataFormat": "svg",
+      "file": "assets/5c0896569305ab177d87caa31aad2a72.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§13",
+          "bitmapResolution": 1,
+          "rotationCenterX": 47,
+          "rotationCenterY": 55
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§13",
+          "bitmapResolution": 1,
+          "rotationCenterX": 47,
+          "rotationCenterY": 55
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§13",
+          "bitmapResolution": 1,
+          "rotationCenterX": 47,
+          "rotationCenterY": 55
+        }
+      ]
+    },
+    {
+      "assetId": "5c1dd5022ff4072ba9beaaf16cd35358",
+      "dataFormat": "svg",
+      "file": "assets/5c1dd5022ff4072ba9beaaf16cd35358.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "&",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "&",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "&",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "5c51523fc5c10598bd80152278deb105",
+      "dataFormat": "svg",
+      "file": "assets/5c51523fc5c10598bd80152278deb105.svg",
+      "references": [
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "#d3-bar0",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "5cb19a2469f3c4005bc9b33989071af4",
+      "dataFormat": "svg",
+      "file": "assets/5cb19a2469f3c4005bc9b33989071af4.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d11",
+          "bitmapResolution": 1,
+          "rotationCenterX": 37,
+          "rotationCenterY": 58.38
+        }
+      ]
+    },
+    {
+      "assetId": "5cea32ecb32b819ad29799e413f30c80",
+      "dataFormat": "svg",
+      "file": "assets/5cea32ecb32b819ad29799e413f30c80.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d16",
+          "bitmapResolution": 1,
+          "rotationCenterX": 58,
+          "rotationCenterY": 47.79
+        }
+      ]
+    },
+    {
+      "assetId": "5d70a1c438bf9fd3c6a58222aa14ad78",
+      "dataFormat": "svg",
+      "file": "assets/5d70a1c438bf9fd3c6a58222aa14ad78.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": ":",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": ":",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": ":",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "5f05517a173fe9e60f250bffeebeafa0",
+      "dataFormat": "svg",
+      "file": "assets/5f05517a173fe9e60f250bffeebeafa0.svg",
+      "references": [
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "#d3-bar1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "5f8fce48ff1b04f4235d2ae6835a9908",
+      "dataFormat": "svg",
+      "file": "assets/5f8fce48ff1b04f4235d2ae6835a9908.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 42,
+          "rotationCenterY": 59.52
+        }
+      ]
+    },
+    {
+      "assetId": "5fc833e558b5abb5e37a48ff19f43838",
+      "dataFormat": "svg",
+      "file": "assets/5fc833e558b5abb5e37a48ff19f43838.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "Q",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "Q",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "Q",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "5ff939d2bf63b90fc4efd5005459dd31",
+      "dataFormat": "svg",
+      "file": "assets/5ff939d2bf63b90fc4efd5005459dd31.svg",
+      "references": [
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "#chip-icon",
+          "bitmapResolution": 1,
+          "rotationCenterX": 7,
+          "rotationCenterY": 7
+        }
+      ]
+    },
+    {
+      "assetId": "61a3d0668194e17bc0be7a14ddc5b242",
+      "dataFormat": "svg",
+      "file": "assets/61a3d0668194e17bc0be7a14ddc5b242.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d8",
+          "bitmapResolution": 1,
+          "rotationCenterX": 30.53,
+          "rotationCenterY": 65.78
+        }
+      ]
+    },
+    {
+      "assetId": "64c3b55cd38f7dd0b0e3c0f99e0d39de",
+      "dataFormat": "svg",
+      "file": "assets/64c3b55cd38f7dd0b0e3c0f99e0d39de.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "sprites-4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "65e1b20164d43475ceec26773286ac2c",
+      "dataFormat": "svg",
+      "file": "assets/65e1b20164d43475ceec26773286ac2c.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#lib-head-c",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "660b351a1f94bc15b049f5c41d4c4eec",
+      "dataFormat": "svg",
+      "file": "assets/660b351a1f94bc15b049f5c41d4c4eec.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 43.35,
+          "rotationCenterY": 48.98
+        }
+      ]
+    },
+    {
+      "assetId": "6667936a2793aade66c765c329379ad0",
+      "dataFormat": "svg",
+      "file": "assets/6667936a2793aade66c765c329379ad0.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 44,
+          "rotationCenterY": 46
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 44,
+          "rotationCenterY": 46
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 44,
+          "rotationCenterY": 46
+        }
+      ]
+    },
+    {
+      "assetId": "66d733656e08e7a8c5c573b48cd36095",
+      "dataFormat": "svg",
+      "file": "assets/66d733656e08e7a8c5c573b48cd36095.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#ic-eyex-w",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "6b3cc896a8350364a75732e7b43764b0",
+      "dataFormat": "svg",
+      "file": "assets/6b3cc896a8350364a75732e7b43764b0.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "sprites-2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "6bc5d8e6bda50937f7a87adba125ebfd",
+      "dataFormat": "svg",
+      "file": "assets/6bc5d8e6bda50937f7a87adba125ebfd.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-minus",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "6d1e4a6483db7c18a2807c2ee130ef7e",
+      "dataFormat": "svg",
+      "file": "assets/6d1e4a6483db7c18a2807c2ee130ef7e.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ts-text",
+          "bitmapResolution": 1,
+          "rotationCenterX": 13,
+          "rotationCenterY": 13
+        }
+      ]
+    },
+    {
+      "assetId": "6ec04ee0f70853f367f78c8a2cbacaed",
+      "dataFormat": "svg",
+      "file": "assets/6ec04ee0f70853f367f78c8a2cbacaed.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ts-fill",
+          "bitmapResolution": 1,
+          "rotationCenterX": 13,
+          "rotationCenterY": 13
+        }
+      ]
+    },
+    {
+      "assetId": "6f2cc25fdaa4dd9631459cdcad131f18",
+      "dataFormat": "svg",
+      "file": "assets/6f2cc25fdaa4dd9631459cdcad131f18.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "739ccb31709e55f35048d9ca08218e1a",
+      "dataFormat": "svg",
+      "file": "assets/739ccb31709e55f35048d9ca08218e1a.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "]",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "]",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "]",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "7535b1ed162ef9c2277e022a8e874294",
+      "dataFormat": "svg",
+      "file": "assets/7535b1ed162ef9c2277e022a8e874294.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "75548cf20608df01a53170a495b71257",
+      "dataFormat": "svg",
+      "file": "assets/75548cf20608df01a53170a495b71257.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d17",
+          "bitmapResolution": 1,
+          "rotationCenterX": 58,
+          "rotationCenterY": 25.9
+        }
+      ]
+    },
+    {
+      "assetId": "7ebe7416fae74ac2cf67155004053cef",
+      "dataFormat": "svg",
+      "file": "assets/7ebe7416fae74ac2cf67155004053cef.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#ic-eyex",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "7f1f9f324ae8fc26336d3db7979d4298",
+      "dataFormat": "svg",
+      "file": "assets/7f1f9f324ae8fc26336d3db7979d4298.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-caret",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "83505b88598bd663f08fbb5c16373684",
+      "dataFormat": "svg",
+      "file": "assets/83505b88598bd663f08fbb5c16373684.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#listbg",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+      "dataFormat": "wav",
+      "file": "assets/83a9787d4cb6f3b7632b4ddfebf74367.wav",
+      "references": [
+        {
+          "target": "Stage",
+          "kind": "sound",
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "assetId": "84e5aea8ce6fb952875142328a224698",
+      "dataFormat": "svg",
+      "file": "assets/84e5aea8ce6fb952875142328a224698.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-copy",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "85b38c5d914a4793f5c63b497366e045",
+      "dataFormat": "svg",
+      "file": "assets/85b38c5d914a4793f5c63b497366e045.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "7",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "7",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "7",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "876b7e8313b3e2cc197cfffb2b2f7051",
+      "dataFormat": "svg",
+      "file": "assets/876b7e8313b3e2cc197cfffb2b2f7051.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "run-2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "87a138bab4e4e74caa04f22824de96b6",
+      "dataFormat": "svg",
+      "file": "assets/87a138bab4e4e74caa04f22824de96b6.svg",
+      "references": [
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "#d3-bar2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "87cf8c5f33df3e662dcf848d4f21f408",
+      "dataFormat": "svg",
+      "file": "assets/87cf8c5f33df3e662dcf848d4f21f408.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "S",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "S",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "S",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "88b0c5858fe97f12bf29122fa546dff6",
+      "dataFormat": "svg",
+      "file": "assets/88b0c5858fe97f12bf29122fa546dff6.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "W",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "W",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "W",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "8b109319ed487447e5c3d670f05b3b1b",
+      "dataFormat": "svg",
+      "file": "assets/8b109319ed487447e5c3d670f05b3b1b.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "}",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "}",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "}",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "8cc51c5d6d87ad43d0e7e00587199585",
+      "dataFormat": "svg",
+      "file": "assets/8cc51c5d6d87ad43d0e7e00587199585.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "p",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "p",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "p",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "8db3aebb27dab5d313ced278df82f2af",
+      "dataFormat": "svg",
+      "file": "assets/8db3aebb27dab5d313ced278df82f2af.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "{",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "{",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "{",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "905f6af5a1c4a11fcbe3ea7d9b5173fd",
+      "dataFormat": "svg",
+      "file": "assets/905f6af5a1c4a11fcbe3ea7d9b5173fd.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "X",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "X",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "X",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "90feafe7a0d54eaa2d19eedf78484959",
+      "dataFormat": "svg",
+      "file": "assets/90feafe7a0d54eaa2d19eedf78484959.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 42,
+          "rotationCenterY": 53.27
+        }
+      ]
+    },
+    {
+      "assetId": "92161a11e851ecda94cbbb985018fed6",
+      "dataFormat": "svg",
+      "file": "assets/92161a11e851ecda94cbbb985018fed6.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 72,
+          "rotationCenterY": 96
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 72,
+          "rotationCenterY": 96
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 72,
+          "rotationCenterY": 96
+        }
+      ]
+    },
+    {
+      "assetId": "921d1b2c9af84c3fcfe2a75eedc13607",
+      "dataFormat": "svg",
+      "file": "assets/921d1b2c9af84c3fcfe2a75eedc13607.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "6",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "6",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "6",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "94e79fe71c38049fd67c938210ab8282",
+      "dataFormat": "svg",
+      "file": "assets/94e79fe71c38049fd67c938210ab8282.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "~",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "~",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "~",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "9999e20cd5e7dcd8bed721b32aed8413",
+      "dataFormat": "svg",
+      "file": "assets/9999e20cd5e7dcd8bed721b32aed8413.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "Y",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "Y",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "Y",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "99e311fd7a25e2355541b8f147d6690b",
+      "dataFormat": "svg",
+      "file": "assets/99e311fd7a25e2355541b8f147d6690b.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "costumes-3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "9ae1da8e1f6dff808154645a0c3a7377",
+      "dataFormat": "svg",
+      "file": "assets/9ae1da8e1f6dff808154645a0c3a7377.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "code-3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "9af27a7ad39ec41b7cbfda3622d08a1a",
+      "dataFormat": "svg",
+      "file": "assets/9af27a7ad39ec41b7cbfda3622d08a1a.svg",
+      "references": [
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "_",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "-",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": ",",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": ":",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "!",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "?",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": ".",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "'",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "\"",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "(",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": ")",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "[",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "]",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "§",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "@",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "*",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "/",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "&",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "#",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "%",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "^",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "+",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "<",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "=",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": ">",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "►",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "◄",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "◻",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "$",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "0",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "6",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "7",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "8",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "9",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "a",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "A",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "b",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "B",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "c",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "C",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "d",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "D",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "e",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "E",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "f",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "F",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "g",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "G",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "h",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "H",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "i",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "I",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "j",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "J",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "k",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "K",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "l",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "L",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "m",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "M",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "n",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "N",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "o",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "O",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "p",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "P",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "q",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "Q",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "r",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "R",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "s",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "S",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "t",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "T",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "u",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "U",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "v",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "V",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "w",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "W",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "x",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "X",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "y",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "Y",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "z",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": "Z",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "_",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "-",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": ",",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": ":",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "!",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "?",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": ".",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "'",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "\"",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "(",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": ")",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "[",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "]",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "@",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "*",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "/",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "&",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "#",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "%",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "^",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "+",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "<",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "=",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": ">",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "►",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "◄",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "◻",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "$",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "0",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "6",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "7",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "8",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "9",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "a",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "A",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "b",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "B",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "c",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "C",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "d",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "D",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "e",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "E",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "f",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "F",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "g",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "G",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "h",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "H",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "i",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "I",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "j",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "J",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "k",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "K",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "l",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "L",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "m",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "M",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "n",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "N",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "o",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "O",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "p",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "P",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "q",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "Q",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "r",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "R",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "s",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "S",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "t",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "T",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "u",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "U",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "v",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "V",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "w",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "W",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "x",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "X",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "y",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "Y",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "z",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "Z",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "9b0bee452cb3b6a64d996a4c6169768e",
+      "dataFormat": "svg",
+      "file": "assets/9b0bee452cb3b6a64d996a4c6169768e.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "!",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "!",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "!",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "9c0b568f3e739ff41998b746f8b5b4e6",
+      "dataFormat": "svg",
+      "file": "assets/9c0b568f3e739ff41998b746f8b5b4e6.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "9",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "9",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "9",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "9c68b97fb4ed592cee36cd41fe2d5e33",
+      "dataFormat": "svg",
+      "file": "assets/9c68b97fb4ed592cee36cd41fe2d5e33.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "*",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "*",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "*",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "9d8021c216fb92cc708e1e96f3ed2b52",
+      "dataFormat": "svg",
+      "file": "assets/9d8021c216fb92cc708e1e96f3ed2b52.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§14",
+          "bitmapResolution": 1,
+          "rotationCenterX": 47,
+          "rotationCenterY": 55
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§14",
+          "bitmapResolution": 1,
+          "rotationCenterX": 47,
+          "rotationCenterY": 55
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§14",
+          "bitmapResolution": 1,
+          "rotationCenterX": 47,
+          "rotationCenterY": 55
+        }
+      ]
+    },
+    {
+      "assetId": "9dc478c96bcc43086fb34f1e80c63ea4",
+      "dataFormat": "svg",
+      "file": "assets/9dc478c96bcc43086fb34f1e80c63ea4.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#checker",
+          "bitmapResolution": 1,
+          "rotationCenterX": 188,
+          "rotationCenterY": 160
+        }
+      ]
+    },
+    {
+      "assetId": "9f1eae679f5f30cbd8f300d6a816f021",
+      "dataFormat": "svg",
+      "file": "assets/9f1eae679f5f30cbd8f300d6a816f021.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "d",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "d",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "d",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "9f794f2ca6969f8f21278effe13735ba",
+      "dataFormat": "svg",
+      "file": "assets/9f794f2ca6969f8f21278effe13735ba.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "sprites-1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "a1ab94c8172c3b97ed9a2bf7c32172cd",
+      "dataFormat": "svg",
+      "file": "assets/a1ab94c8172c3b97ed9a2bf7c32172cd.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 55,
+          "rotationCenterY": 37
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 55,
+          "rotationCenterY": 37
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 55,
+          "rotationCenterY": 37
+        }
+      ]
+    },
+    {
+      "assetId": "a1dd9311dacd25fd0c5e5381b984b8e0",
+      "dataFormat": "png",
+      "file": "assets/a1dd9311dacd25fd0c5e5381b984b8e0.png",
+      "references": [
+        {
+          "target": "Stage",
+          "kind": "costume",
+          "name": "3d",
+          "bitmapResolution": 2,
+          "rotationCenterX": 480,
+          "rotationCenterY": 360
+        }
+      ]
+    },
+    {
+      "assetId": "a29c101a6c2c2f9e55347e8e041d9926",
+      "dataFormat": "svg",
+      "file": "assets/a29c101a6c2c2f9e55347e8e041d9926.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "-",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "-",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "-",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "a2a3485a0fea2bf9c3b27a1d5a119cdb",
+      "dataFormat": "svg",
+      "file": "assets/a2a3485a0fea2bf9c3b27a1d5a119cdb.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "costumes-0",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "a2cf1e186f730e7705deb93be7452ebf",
+      "dataFormat": "svg",
+      "file": "assets/a2cf1e186f730e7705deb93be7452ebf.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "run-1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "a3690856664c4f64d3c42ec216a033b5",
+      "dataFormat": "svg",
+      "file": "assets/a3690856664c4f64d3c42ec216a033b5.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "N",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "N",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "N",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "a45909576d3187c585f1de6b27bda725",
+      "dataFormat": "svg",
+      "file": "assets/a45909576d3187c585f1de6b27bda725.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "@",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "@",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "@",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "a5967fb02d4c9adedb24d4e3349ef92c",
+      "dataFormat": "svg",
+      "file": "assets/a5967fb02d4c9adedb24d4e3349ef92c.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d21",
+          "bitmapResolution": 1,
+          "rotationCenterX": 18.22,
+          "rotationCenterY": 53.11
+        }
+      ]
+    },
+    {
+      "assetId": "a778dda9b7c00300aa99b9c5f93bd36c",
+      "dataFormat": "svg",
+      "file": "assets/a778dda9b7c00300aa99b9c5f93bd36c.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d18",
+          "bitmapResolution": 1,
+          "rotationCenterX": 39.2,
+          "rotationCenterY": 51.62
+        }
+      ]
+    },
+    {
+      "assetId": "ac6a475fbf5be1bfbe13a438b3a1ce95",
+      "dataFormat": "svg",
+      "file": "assets/ac6a475fbf5be1bfbe13a438b3a1ce95.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "costumes-1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "ac9e6d36006c272a0eddaf3cb3f6cecf",
+      "dataFormat": "svg",
+      "file": "assets/ac9e6d36006c272a0eddaf3cb3f6cecf.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "<",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "<",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "<",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "ad3890c1c64179fba05f58e8d849a6ef",
+      "dataFormat": "svg",
+      "file": "assets/ad3890c1c64179fba05f58e8d849a6ef.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d12",
+          "bitmapResolution": 1,
+          "rotationCenterX": 36,
+          "rotationCenterY": 71.54
+        }
+      ]
+    },
+    {
+      "assetId": "ae10bae90a7e5032aa154a55a7d8b110",
+      "dataFormat": "svg",
+      "file": "assets/ae10bae90a7e5032aa154a55a7d8b110.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "U",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "U",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "U",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "aef885647b0517d551f25b9a4c9b6886",
+      "dataFormat": "svg",
+      "file": "assets/aef885647b0517d551f25b9a4c9b6886.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "v",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "v",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "v",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "af646797553ef414c8315dbee8ffa802",
+      "dataFormat": "svg",
+      "file": "assets/af646797553ef414c8315dbee8ffa802.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "8",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "8",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "8",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "af75e6b35a7ec2cad3f131dbaa265f2d",
+      "dataFormat": "svg",
+      "file": "assets/af75e6b35a7ec2cad3f131dbaa265f2d.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#ic-eye-w",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "afc9e0598aaf547375e2a2e999b8f569",
+      "dataFormat": "svg",
+      "file": "assets/afc9e0598aaf547375e2a2e999b8f569.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d7",
+          "bitmapResolution": 1,
+          "rotationCenterX": 22.39,
+          "rotationCenterY": 50.86
+        }
+      ]
+    },
+    {
+      "assetId": "afea79264a0cc01b576c9037b8c8cc7a",
+      "dataFormat": "svg",
+      "file": "assets/afea79264a0cc01b576c9037b8c8cc7a.svg",
+      "references": [
+        {
+          "target": "Render",
+          "kind": "costume",
+          "name": "#d3-shapes",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "b207931b785e5c5ed4b70c81d27e59be",
+      "dataFormat": "svg",
+      "file": "assets/b207931b785e5c5ed4b70c81d27e59be.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "z",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "z",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "z",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "b4433ba2b16839254c51ee182504b439",
+      "dataFormat": "svg",
+      "file": "assets/b4433ba2b16839254c51ee182504b439.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "?",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "?",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "?",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "b61b1077b0ea1931abee9dbbfa7903ff",
+      "dataFormat": "png",
+      "file": "assets/b61b1077b0ea1931abee9dbbfa7903ff.png",
+      "references": [
+        {
+          "target": "Stage",
+          "kind": "costume",
+          "name": "code",
+          "bitmapResolution": 2,
+          "rotationCenterX": 480,
+          "rotationCenterY": 360
+        }
+      ]
+    },
+    {
+      "assetId": "b739921524aae0d9df8d1f036ad03d65",
+      "dataFormat": "svg",
+      "file": "assets/b739921524aae0d9df8d1f036ad03d65.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-bitmap",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "bb57fbef237e7aa33a0fe2f195ed9041",
+      "dataFormat": "svg",
+      "file": "assets/bb57fbef237e7aa33a0fe2f195ed9041.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "B",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "B",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "B",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "bc704ff67ff66d0b18875aa725894c46",
+      "dataFormat": "svg",
+      "file": "assets/bc704ff67ff66d0b18875aa725894c46.svg",
+      "references": [
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "#chip-bg",
+          "bitmapResolution": 1,
+          "rotationCenterX": 57,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "bc706a7648342aaacac9050378b40c43",
+      "dataFormat": "svg",
+      "file": "assets/bc706a7648342aaacac9050378b40c43.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§6",
+          "bitmapResolution": 1,
+          "rotationCenterX": 72,
+          "rotationCenterY": 96
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§6",
+          "bitmapResolution": 1,
+          "rotationCenterX": 72,
+          "rotationCenterY": 96
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§6",
+          "bitmapResolution": 1,
+          "rotationCenterX": 72,
+          "rotationCenterY": 96
+        }
+      ]
+    },
+    {
+      "assetId": "bcf454acf82e4504149f7ffe07081dbc",
+      "dataFormat": "svg",
+      "file": "assets/bcf454acf82e4504149f7ffe07081dbc.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 48,
+          "rotationCenterY": 50
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 48,
+          "rotationCenterY": 50
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§1",
+          "bitmapResolution": 1,
+          "rotationCenterX": 48,
+          "rotationCenterY": 50
+        }
+      ]
+    },
+    {
+      "assetId": "bd372611a4382e2bdfbeec2fbbeed9e2",
+      "dataFormat": "svg",
+      "file": "assets/bd372611a4382e2bdfbeec2fbbeed9e2.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "costumes-4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "bdf23fedc05f597513db21c116f4fe76",
+      "dataFormat": "svg",
+      "file": "assets/bdf23fedc05f597513db21c116f4fe76.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-brush",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "be621b2846538052e1221b74311c4283",
+      "dataFormat": "svg",
+      "file": "assets/be621b2846538052e1221b74311c4283.svg",
+      "references": [
+        {
+          "target": "Editor",
+          "kind": "costume",
+          "name": " ",
+          "bitmapResolution": 1,
+          "rotationCenterX": 87,
+          "rotationCenterY": 79
+        }
+      ]
+    },
+    {
+      "assetId": "bed359cac495fe40ece2af7caad2d2d1",
+      "dataFormat": "svg",
+      "file": "assets/bed359cac495fe40ece2af7caad2d2d1.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "run-4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "c225d8c8dff3f1e85b4b6bcd424c9ea3",
+      "dataFormat": "svg",
+      "file": "assets/c225d8c8dff3f1e85b4b6bcd424c9ea3.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "\\",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "\\",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "\\",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "c385381106403b31f5c358a6023670fd",
+      "dataFormat": "svg",
+      "file": "assets/c385381106403b31f5c358a6023670fd.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ts-eraser",
+          "bitmapResolution": 1,
+          "rotationCenterX": 13,
+          "rotationCenterY": 13
+        }
+      ]
+    },
+    {
+      "assetId": "c3b51eee54d64707bb678fec302f1216",
+      "dataFormat": "svg",
+      "file": "assets/c3b51eee54d64707bb678fec302f1216.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "x",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "x",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "x",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "c543290925c1b61fa99ef088251c2e4d",
+      "dataFormat": "svg",
+      "file": "assets/c543290925c1b61fa99ef088251c2e4d.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#frame-v",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "c57862ae964e02db97211c7a41a9208b",
+      "dataFormat": "svg",
+      "file": "assets/c57862ae964e02db97211c7a41a9208b.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "j",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "j",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "j",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "c6391d6cc9fc9000b7a55f1ed1aaad0b",
+      "dataFormat": "svg",
+      "file": "assets/c6391d6cc9fc9000b7a55f1ed1aaad0b.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": ",",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": ",",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": ",",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "c9091631ee5fbfce0ed24779f2118d4e",
+      "dataFormat": "svg",
+      "file": "assets/c9091631ee5fbfce0ed24779f2118d4e.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d9",
+          "bitmapResolution": 1,
+          "rotationCenterX": 50,
+          "rotationCenterY": 25.67
+        }
+      ]
+    },
+    {
+      "assetId": "caf34c4908ffb4539f86472cce466c21",
+      "dataFormat": "svg",
+      "file": "assets/caf34c4908ffb4539f86472cce466c21.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-x",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#ic-x",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "cb01524daf6ca7494367880d196a6a59",
+      "dataFormat": "svg",
+      "file": "assets/cb01524daf6ca7494367880d196a6a59.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d22",
+          "bitmapResolution": 1,
+          "rotationCenterX": 37.12,
+          "rotationCenterY": 36.04
+        }
+      ]
+    },
+    {
+      "assetId": "cbb157a9e5fca39d904241e036be7aae",
+      "dataFormat": "svg",
+      "file": "assets/cbb157a9e5fca39d904241e036be7aae.svg",
+      "references": [
+        {
+          "target": "Start Hint",
+          "kind": "costume",
+          "name": "hint",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "ccea84d70086b573bdb1b357bdf76194",
+      "dataFormat": "svg",
+      "file": "assets/ccea84d70086b573bdb1b357bdf76194.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "i",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "i",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "i",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "d09f5784c332ad0aeb2ce2f8911c530b",
+      "dataFormat": "svg",
+      "file": "assets/d09f5784c332ad0aeb2ce2f8911c530b.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "[",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "[",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "[",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "d203097c334bd7102afc76bf9b470693",
+      "dataFormat": "svg",
+      "file": "assets/d203097c334bd7102afc76bf9b470693.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#frame-b",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "d27716e022fb5f747d7b09fe6eeeca06",
+      "dataFormat": "svg",
+      "file": "assets/d27716e022fb5f747d7b09fe6eeeca06.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§10",
+          "bitmapResolution": 1,
+          "rotationCenterX": 71,
+          "rotationCenterY": 107
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§10",
+          "bitmapResolution": 1,
+          "rotationCenterX": 71,
+          "rotationCenterY": 107
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§10",
+          "bitmapResolution": 1,
+          "rotationCenterX": 71,
+          "rotationCenterY": 107
+        }
+      ]
+    },
+    {
+      "assetId": "d36f6603ec293d2c2198d3ea05109fe0",
+      "dataFormat": "png",
+      "file": "assets/d36f6603ec293d2c2198d3ea05109fe0.png",
+      "references": [
+        {
+          "target": "Parser",
+          "kind": "costume",
+          "name": "costume1",
+          "bitmapResolution": 2,
+          "rotationCenterX": 0,
+          "rotationCenterY": 0
+        },
+        {
+          "target": "font",
+          "kind": "costume",
+          "name": "costume1",
+          "bitmapResolution": 2,
+          "rotationCenterX": 0,
+          "rotationCenterY": 0
+        }
+      ]
+    },
+    {
+      "assetId": "d4a924e149bada614687f63a3024d097",
+      "dataFormat": "svg",
+      "file": "assets/d4a924e149bada614687f63a3024d097.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "J",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "J",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "J",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "d587334ea7a9c6cdadca4b8381d631d2",
+      "dataFormat": "svg",
+      "file": "assets/d587334ea7a9c6cdadca4b8381d631d2.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "/",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "/",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "/",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "d7c1f9fff688aad6218aedef5e39afe3",
+      "dataFormat": "svg",
+      "file": "assets/d7c1f9fff688aad6218aedef5e39afe3.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "code-5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "db15886cfdcb5e2f4459e9074e3990a1",
+      "dataFormat": "svg",
+      "file": "assets/db15886cfdcb5e2f4459e9074e3990a1.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§8",
+          "bitmapResolution": 1,
+          "rotationCenterX": 73,
+          "rotationCenterY": 96
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§8",
+          "bitmapResolution": 1,
+          "rotationCenterX": 73,
+          "rotationCenterY": 96
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§8",
+          "bitmapResolution": 1,
+          "rotationCenterX": 73,
+          "rotationCenterY": 96
+        }
+      ]
+    },
+    {
+      "assetId": "db44ed683246b1ee3aa0b3cf77dc38c7",
+      "dataFormat": "svg",
+      "file": "assets/db44ed683246b1ee3aa0b3cf77dc38c7.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "\"",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "\"",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "\"",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "db55131bf54f96e8986d9b30730e42ce",
+      "dataFormat": "svg",
+      "file": "assets/db55131bf54f96e8986d9b30730e42ce.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§11",
+          "bitmapResolution": 1,
+          "rotationCenterX": 71,
+          "rotationCenterY": 107
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§11",
+          "bitmapResolution": 1,
+          "rotationCenterX": 71,
+          "rotationCenterY": 107
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§11",
+          "bitmapResolution": 1,
+          "rotationCenterX": 71,
+          "rotationCenterY": 107
+        }
+      ]
+    },
+    {
+      "assetId": "db55e19bef922673815b66fedb9df609",
+      "dataFormat": "svg",
+      "file": "assets/db55e19bef922673815b66fedb9df609.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "E",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "E",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "E",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "dc394347c3f73e278dff4a76559de691",
+      "dataFormat": "svg",
+      "file": "assets/dc394347c3f73e278dff4a76559de691.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "costumes-5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "e08bedda3214418067461f5c6e366767",
+      "dataFormat": "svg",
+      "file": "assets/e08bedda3214418067461f5c6e366767.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#ic-eye",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "e1018f05d20c8dbcaa04233e6b23e317",
+      "dataFormat": "svg",
+      "file": "assets/e1018f05d20c8dbcaa04233e6b23e317.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "cat1-a",
+          "bitmapResolution": 1,
+          "rotationCenterX": 50,
+          "rotationCenterY": 50
+        }
+      ]
+    },
+    {
+      "assetId": "e13a1ea0e8b5b7b331c4aad6423d91d8",
+      "dataFormat": "svg",
+      "file": "assets/e13a1ea0e8b5b7b331c4aad6423d91d8.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#blank",
+          "bitmapResolution": 1,
+          "rotationCenterX": 1,
+          "rotationCenterY": 1
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#blank",
+          "bitmapResolution": 1,
+          "rotationCenterX": 1,
+          "rotationCenterY": 1
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "#blank",
+          "bitmapResolution": 1,
+          "rotationCenterX": 1,
+          "rotationCenterY": 1
+        }
+      ]
+    },
+    {
+      "assetId": "e53cdb9f846170b4169533565d84e9df",
+      "dataFormat": "svg",
+      "file": "assets/e53cdb9f846170b4169533565d84e9df.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "l",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "l",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "l",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "e553dbfbce4948145f9de01ca5aead52",
+      "dataFormat": "svg",
+      "file": "assets/e553dbfbce4948145f9de01ca5aead52.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "n",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "n",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "n",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "e6da53ba4026560bd51bb0d2fccec92c",
+      "dataFormat": "svg",
+      "file": "assets/e6da53ba4026560bd51bb0d2fccec92c.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "run-0",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "e7317f121d6f1a14a0af69aa249e2d1c",
+      "dataFormat": "svg",
+      "file": "assets/e7317f121d6f1a14a0af69aa249e2d1c.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "%",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "%",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "%",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "ea0d54b9075e74bbb473d17c54159353",
+      "dataFormat": "svg",
+      "file": "assets/ea0d54b9075e74bbb473d17c54159353.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "u",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "u",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "u",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "ebe53b8ffe1f968a97821d19dad62da0",
+      "dataFormat": "svg",
+      "file": "assets/ebe53b8ffe1f968a97821d19dad62da0.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "(",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "(",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "(",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "ec9f429015f1069c3095e171971788cc",
+      "dataFormat": "svg",
+      "file": "assets/ec9f429015f1069c3095e171971788cc.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§3d10",
+          "bitmapResolution": 1,
+          "rotationCenterX": 24,
+          "rotationCenterY": 56.65
+        }
+      ]
+    },
+    {
+      "assetId": "ed5c8deba4f8d3f198720728f149ace9",
+      "dataFormat": "svg",
+      "file": "assets/ed5c8deba4f8d3f198720728f149ace9.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-outlined",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "edbb29b791db7373bd512962758db589",
+      "dataFormat": "svg",
+      "file": "assets/edbb29b791db7373bd512962758db589.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "y",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "y",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "y",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "ee8165e30e7cae91ee4d87c9357bb1e8",
+      "dataFormat": "svg",
+      "file": "assets/ee8165e30e7cae91ee4d87c9357bb1e8.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "e",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "e",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "e",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "efa76954c199f5d1311c2b16284f6bf6",
+      "dataFormat": "svg",
+      "file": "assets/efa76954c199f5d1311c2b16284f6bf6.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "f085532a12d53ff0185d449f9e78a428",
+      "dataFormat": "svg",
+      "file": "assets/f085532a12d53ff0185d449f9e78a428.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "'",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "'",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "'",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "f13fcd4dc3f78a6dee1ab6a642edf1a6",
+      "dataFormat": "svg",
+      "file": "assets/f13fcd4dc3f78a6dee1ab6a642edf1a6.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "4",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "f21cd7e07f983af3f5240eac8b9dc1ff",
+      "dataFormat": "svg",
+      "file": "assets/f21cd7e07f983af3f5240eac8b9dc1ff.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "sprites-5",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "f35d06c9fb0c2ececa8c4b1b9ec1b68a",
+      "dataFormat": "svg",
+      "file": "assets/f35d06c9fb0c2ececa8c4b1b9ec1b68a.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "F",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "F",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "F",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "f3be649f04df7074daad7e8ccf4f15ba",
+      "dataFormat": "svg",
+      "file": "assets/f3be649f04df7074daad7e8ccf4f15ba.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "_",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "_",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "_",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "f3c7cc18485050039c3c0f1cde971f23",
+      "dataFormat": "svg",
+      "file": "assets/f3c7cc18485050039c3c0f1cde971f23.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#ic-filled",
+          "bitmapResolution": 1,
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    },
+    {
+      "assetId": "f41d4fe6aafef642b82df5196eda618f",
+      "dataFormat": "svg",
+      "file": "assets/f41d4fe6aafef642b82df5196eda618f.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "=",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "=",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "=",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "f505a4e9eab5e40e2669a4462dba4c90",
+      "dataFormat": "svg",
+      "file": "assets/f505a4e9eab5e40e2669a4462dba4c90.svg",
+      "references": [
+        {
+          "target": "Runtime",
+          "kind": "costume",
+          "name": "§12",
+          "bitmapResolution": 1,
+          "rotationCenterX": 47,
+          "rotationCenterY": 55
+        },
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "§12",
+          "bitmapResolution": 1,
+          "rotationCenterX": 47,
+          "rotationCenterY": 55
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "§12",
+          "bitmapResolution": 1,
+          "rotationCenterX": 47,
+          "rotationCenterY": 55
+        }
+      ]
+    },
+    {
+      "assetId": "f64cb5eb7ea1008d0404c6842f451227",
+      "dataFormat": "svg",
+      "file": "assets/f64cb5eb7ea1008d0404c6842f451227.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "H",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "H",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "H",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "f70c02d9c96253ef46d9aa2483fe2bc2",
+      "dataFormat": "svg",
+      "file": "assets/f70c02d9c96253ef46d9aa2483fe2bc2.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "R",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "R",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "R",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "f747addba39c493bc90bc1200a2bb1a3",
+      "dataFormat": "svg",
+      "file": "assets/f747addba39c493bc90bc1200a2bb1a3.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "`",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "`",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "`",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "f7ca46f740d64c2b4f0e640b652d1353",
+      "dataFormat": "svg",
+      "file": "assets/f7ca46f740d64c2b4f0e640b652d1353.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "b",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "b",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "b",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "f850be26dc60b3cd6590f26e26ecc34d",
+      "dataFormat": "svg",
+      "file": "assets/f850be26dc60b3cd6590f26e26ecc34d.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "#frame-3",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "f8f2b71309f29667ff2ce4a237c9e57b",
+      "dataFormat": "svg",
+      "file": "assets/f8f2b71309f29667ff2ce4a237c9e57b.svg",
+      "references": [
+        {
+          "target": "Tabs",
+          "kind": "costume",
+          "name": "code-2",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "f96754a4d2cefd57984ca000deefa69b",
+      "dataFormat": "svg",
+      "file": "assets/f96754a4d2cefd57984ca000deefa69b.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "r",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "r",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "r",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "fc822bf56dba10da3d32e64cfe24472b",
+      "dataFormat": "svg",
+      "file": "assets/fc822bf56dba10da3d32e64cfe24472b.svg",
+      "references": [
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "#lib-bg",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "assetId": "fee51fb28d8e955956530b34d264fe22",
+      "dataFormat": "svg",
+      "file": "assets/fee51fb28d8e955956530b34d264fe22.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "m",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "m",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "m",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "ff0c0df2f4a484aeeb2c8c483ff918c0",
+      "dataFormat": "svg",
+      "file": "assets/ff0c0df2f4a484aeeb2c8c483ff918c0.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "f",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "f",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "f",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    },
+    {
+      "assetId": "ff8000257ff14f285ff07e85c47dcb35",
+      "dataFormat": "svg",
+      "file": "assets/ff8000257ff14f285ff07e85c47dcb35.svg",
+      "references": [
+        {
+          "target": "Paint",
+          "kind": "costume",
+          "name": "g",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Sprites",
+          "kind": "costume",
+          "name": "g",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        },
+        {
+          "target": "Chip",
+          "kind": "costume",
+          "name": "g",
+          "bitmapResolution": 1,
+          "rotationCenterX": 2,
+          "rotationCenterY": 42
+        }
+      ]
+    }
+  ]
+}
